@@ -13947,6 +13947,144 @@
    ],
    "reliability": "primaire",
    "notes": "Citations relues dans le PDF officiel du rapport (doi:10.2806/8618665 ; résumé daté du 16 septembre 2026), le site eurofound.europa.eu refusant les outils automatiques. Auteurs : Agnès Parent-Thirion, Jorge Cabrita, Franz Ferdinand Eiffe, Sara Riso, Christopher White, Karel Fric et John Hurley. Le lien entre IA générative et moindre monotonie est descriptif : les auteurs l'attribuent en partie au profil des utilisateurs (cadres et professions intellectuelles, plus diplômés et plus autonomes). Les chiffres sur les tâches créées ou supprimées portent sur l'ensemble des technologies numériques, pas sur la seule IA."
+  },
+  {
+   "id": "src-manifeste-paris-2026",
+   "title": "Contre l’oligarchie internationale. Le Manifeste de Paris",
+   "authors": [
+    "p-zucman"
+   ],
+   "publisher": "Manifeste de Paris (version abrégée en ligne) ; texte intégral aux éditions du Seuil",
+   "date": "2026-11-21",
+   "url": "https://parismanifesto.world/",
+   "lang": "fr",
+   "kind": "déclaration",
+   "planets": [
+    "centre",
+    "pouvoir"
+   ],
+   "currents": [
+    "economistes",
+    "gouvernance"
+   ],
+   "thesis": "Manifeste collectif lancé par l'économiste Gabriel Zucman à l'occasion du premier Sommet de Paris contre l'oligarchie internationale. Il soutient que l'extrême richesse se convertit en pouvoir sur les grandes entreprises, les médias et les politiques publiques, y compris sur le choix de développer l'intelligence artificielle, et que ce pouvoir est devenu planétaire. Il propose un impôt plancher sur les ultra-riches, la protection de l'indépendance des médias et un modèle de propriété « international et déprivatisé » des sociétés d'IA.",
+   "key_facts": [
+    "Version abrégée publiée en ligne et datée du 21 novembre 2026 ; texte intégral paru la veille au Seuil (collection Libelle, 72 pages).",
+    "178 signataires affichés sur le site le 23 novembre 2026, dont 26 premiers signataires parmi lesquels quatre prix Nobel d'économie : Daron Acemoglu, Esther Duflo, Paul Krugman et Joseph Stiglitz.",
+    "Signataires venus de l'économie, de la philosophie, de la science politique et du droit (Thomas Piketty, Mariana Mazzucato, Nancy Fraser, Lea Ypi…), dont des spécialistes du numérique (Cecilia Rikap, Isabelle Ferreras, Lawrence Lessig, Mark Coeckelbergh, José van Dijck, Mark Graham), des dirigeants syndicaux (TUC, CGIL, CSI selon le communiqué du sommet) et des voix d'Inde, d'Afrique et d'Amérique latine ; aucune voix chinoise ou japonaise dans la liste.",
+    "Lancé lors du 1er Sommet de Paris contre l'oligarchie internationale (Théâtre de la Concorde, 21 novembre 2026), organisé par l'Observatoire international de la fiscalité, l'ICRICT et le PSE Stone Center ; l'IA y faisait l'objet d'un des trois grands débats, « IA : pour une propriété universelle des savoirs ».",
+    "Selon le manifeste, les 0,0001 % les plus riches détenaient l'équivalent de 3 % du PIB mondial en 1987 et de 17 % en 2026 (d'après les classements Forbes)."
+   ],
+   "quotes": [
+    {
+     "text": "le pouvoir de décider de la marche d’entreprises multinationales dont les choix – comme celui de développer l’intelligence artificielle – affectent l’ensemble de l’humanité",
+     "speaker": "p-zucman",
+     "status": "verifiee",
+     "checked_at": "https://parismanifesto.world/"
+    },
+    {
+     "text": "Quand quelques barons de la tech décident de recouvrir la Terre de data centers particulièrement énergivores et consommateurs d’eau, ce ne sont pas seulement les ressources du Tennessee ou de la Mongolie intérieure qui se voient ainsi accaparées, c’est la planète dans son ensemble qui court vers l’abîme.",
+     "speaker": "p-zucman",
+     "status": "verifiee",
+     "checked_at": "https://parismanifesto.world/"
+    },
+    {
+     "text": "un nouveau modèle de propriété – international et déprivatisé – des sociétés d’intelligence artificielle",
+     "speaker": "p-zucman",
+     "status": "verifiee",
+     "checked_at": "https://parismanifesto.world/"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Texte collectif : les citations sont attribuées à Gabriel Zucman en tant qu'initiateur, ce qui est une convention. Citations relues mot pour mot dans la version abrégée en ligne ; le texte intégral (Seuil, https://www.seuil.com/ouvrage/contre-l-oligarchie-internationale-gabriel-zucman/9782021650952) n'est pas en accès libre et n'a pas été relu. Signataires comptés sur https://parismanifesto.world/signataires/ ; la liste est ouverte et évolue. Programme du sommet : https://parisagainstoligarchy.world/. Le manifeste ne détaille pas, dans sa version abrégée, la forme du modèle de propriété proposé pour l'IA."
+  },
+  {
+   "id": "src-rikap-jacobin-2026",
+   "title": "AI Is a Product of Humanity. Humanity Should Own AI.",
+   "authors": [
+    "p-rikap"
+   ],
+   "publisher": "Jacobin",
+   "date": "2026-07-12",
+   "url": "https://jacobin.com/2026/07/ai-big-tech-global-ownership-control",
+   "access": "payant",
+   "lang": "en",
+   "kind": "article",
+   "planets": [
+    "pouvoir",
+    "centre"
+   ],
+   "currents": [
+    "economistes",
+    "ethique-critique"
+   ],
+   "thesis": "Cecilia Rikap soutient que l'IA générative est entraînée sur la production créative du monde entier, puis affinée grâce aux requêtes de ses utilisateurs, alors que ses profits reviennent à quelques milliardaires américains. Elle en conclut que l'humanité devrait non seulement partager les profits de l'IA, mais aussi la contrôler, et juge raisonnable, à titre de compensation, la taxe ponctuelle payable en actions proposée par Bernie Sanders.",
+   "key_facts": [
+    "L'autrice est signataire du Manifeste de Paris (novembre 2026) et a participé au débat « IA : pour une propriété universelle des savoirs » du Sommet de Paris contre l'oligarchie internationale (21 novembre 2026).",
+    "Elle cite la proposition de Bernie Sanders : une taxe ponctuelle de 50 % sur des entreprises d'IA comme OpenAI, Anthropic et xAI, payée en actions."
+   ],
+   "quotes": [
+    {
+     "text": "AI is, unmistakably, a product of humanity.",
+     "fr": "L'IA est, sans aucun doute possible, un produit de l'humanité.",
+     "speaker": "p-rikap",
+     "status": "verifiee",
+     "checked_at": "https://jacobin.com/2026/07/ai-big-tech-global-ownership-control"
+    },
+    {
+     "text": "Bernie Sanders’ call for levying a one-time 50 percent tax on AI companies like OpenAI, Anthropic, and xAI — to be paid in stock — is, seen from this perspective, a reasonable compensatory measure.",
+     "fr": "L'appel de Bernie Sanders à prélever une taxe ponctuelle de 50 % sur des entreprises d'IA comme OpenAI, Anthropic et xAI, payée en actions, est, de ce point de vue, une mesure compensatoire raisonnable.",
+     "speaker": "p-rikap",
+     "status": "verifiee",
+     "checked_at": "https://jacobin.com/2026/07/ai-big-tech-global-ownership-control"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Article réservé aux abonnés : seule l'introduction est lisible librement, et les citations viennent de cette partie. Le chapô (« We don't just deserve a share of AI's profits — we deserve control over it. ») n'est pas cité, car il peut être de la rédaction. Anthropic, qui a fourni l'IA utilisée pour ce corpus, fait partie des entreprises visées par la taxe évoquée."
+  },
+  {
+   "id": "src-mazzucato-ai-for-what-2025",
+   "title": "AI for What? Public value creation versus extractive rents",
+   "authors": [
+    "p-mazzucato"
+   ],
+   "publisher": "Substack de Mariana Mazzucato",
+   "date": "2025-02-03",
+   "url": "https://marianamazzucato.substack.com/p/ai-for-what",
+   "lang": "en",
+   "kind": "essai",
+   "planets": [
+    "pouvoir",
+    "regulation"
+   ],
+   "currents": [
+    "economistes",
+    "gouvernance"
+   ],
+   "thesis": "À la veille du Sommet pour l'action sur l'IA de Paris (février 2025), Mariana Mazzucato rappelle que les technologies sur lesquelles reposent les géants du numérique ont été financées par l'investissement public, et que l'IA reproduit des schémas d'extraction de rentes. Plutôt que de changer la propriété des entreprises, elle appelle les États à orienter activement le développement de l'IA vers la création de valeur publique et à reconstruire leur propre expertise, faute de quoi ils ne peuvent réguler ce qu'ils ne comprennent pas.",
+   "key_facts": [
+    "Publié le 3 février 2025, une semaine avant le Sommet pour l'action sur l'IA de Paris, où l'autrice intervenait.",
+    "L'autrice est signataire du Manifeste de Paris (novembre 2026), qui demande un modèle de propriété « international et déprivatisé » des sociétés d'IA ; ce texte antérieur met l'accent sur l'orientation par l'État plutôt que sur la propriété.",
+    "Elle cite DeepSeek comme un signe que les barrières d'entrée liées au calcul pourraient baisser, sans préjuger d'une recomposition du marché."
+   ],
+   "quotes": [
+    {
+     "text": "The real question isn't whether or not to regulate AI, but how to actively steer its development toward public value creation rather than value extraction.",
+     "fr": "La vraie question n'est pas de savoir s'il faut réguler l'IA, mais comment orienter activement son développement vers la création de valeur publique plutôt que vers l'extraction de valeur.",
+     "speaker": "p-mazzucato",
+     "status": "verifiee",
+     "checked_at": "https://marianamazzucato.substack.com/p/ai-for-what"
+    },
+    {
+     "text": "It is impossible to regulate a system you don’t understand: what happens when all the knowledge is concentrated in five private companies?",
+     "fr": "Il est impossible de réguler un système que l'on ne comprend pas : que se passe-t-il quand tout le savoir est concentré dans cinq entreprises privées ?",
+     "speaker": "p-mazzucato",
+     "status": "verifiee",
+     "checked_at": "https://marianamazzucato.substack.com/p/ai-for-what"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Billet de blog de l'autrice. Il reprend un passage de son texte de 2019 sur le « féodalisme numérique » (entre guillemets dans le billet, non cité ici)."
   }
  ],
  "people": [
@@ -18005,6 +18143,35 @@
     "economistes"
    ],
    "country": "IE"
+  },
+  {
+   "id": "p-zucman",
+   "name": "Gabriel Zucman",
+   "role": "Économiste, professeur à l'École normale supérieure et à l'université de Californie à Berkeley, directeur de l'Observatoire international de la fiscalité ; initiateur du Manifeste de Paris (2026)",
+   "currents": [
+    "economistes"
+   ],
+   "country": "FR"
+  },
+  {
+   "id": "p-rikap",
+   "name": "Cecilia Rikap",
+   "role": "Économiste argentine, professeure associée d'économie à l'University College London et directrice de la recherche de l'UCL Institute for Innovation and Public Purpose ; autrice de « The Rulers: Corporate Power in the Age of AI and the Cloud » ; signataire du Manifeste de Paris (2026)",
+   "currents": [
+    "economistes",
+    "ethique-critique"
+   ],
+   "country": "GB"
+  },
+  {
+   "id": "p-mazzucato",
+   "name": "Mariana Mazzucato",
+   "role": "Économiste, professeure d'économie de l'innovation et de la valeur publique à l'University College London, directrice fondatrice de l'Institute for Innovation and Public Purpose ; autrice de « The Entrepreneurial State » ; signataire du Manifeste de Paris (2026)",
+   "currents": [
+    "economistes",
+    "gouvernance"
+   ],
+   "country": "GB"
   }
  ],
  "relations": [

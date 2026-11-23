@@ -366,7 +366,7 @@
         {
           "from": [
             "limites",
-            6
+            7
           ],
           "question": "Quel contre-pouvoir une collectivité ou une administration peut-elle exercer, par exemple par ses achats publics ?"
         },
@@ -915,6 +915,22 @@
             ]
           ],
           "question": "Un résultat scientifique produit par une IA privée appartient-il à l'entreprise qui l'a obtenu ?"
+        },
+        {
+          "planet": "pouvoir",
+          "title": "Et si l'IA appartenait à tout le monde ?",
+          "text": "Le 21 novembre 2026, à Paris, l'économiste Gabriel Zucman lance le Manifeste de Paris, signé par 178 chercheurs, syndicalistes et responsables politiques, dont quatre prix Nobel d'économie. Leur diagnostic : une poignée de grandes fortunes décide seule de technologies qui engagent toute l'humanité, comme l'IA. Leur proposition : retirer les sociétés d'IA à leurs propriétaires privés pour leur donner un statut international. Pour Cecilia Rikap, économiste à l'UCL et signataire, l'IA est le produit de toute l'humanité : elle juge raisonnable de taxer les labos en actions. L'histoire d'OpenAI, fondée comme organisation à but non lucratif puis devenue société à mission, rappelle qu'un statut ne garantit rien à lui seul.",
+          "quotes": [
+            [
+              "src-manifeste-paris-2026",
+              2
+            ],
+            [
+              "src-rikap-jacobin-2026",
+              0
+            ]
+          ],
+          "question": "Faut-il faire des grands modèles d'IA un bien commun mondial ? Et qui le gouvernerait ?"
         },
         {
           "planet": "pouvoir",
