@@ -8278,7 +8278,7 @@
     }
    ],
    "reliability": "secondaire",
-   "notes": "Transcription automatique de la vidéo. Entretien militant : plusieurs affirmations sont à ne pas reprendre telles quelles. (1) Roumanie : l'élection de 2024 a été annulée par la Cour constitutionnelle roumaine (6 décembre 2024), pas par la Commission européenne ; le candidat d'extrême droite était arrivé en tête du premier tour. (2) Le « marché de 30 trillions » attribué à Anthropic est mal converti (30 000 milliards de dollars, pas 300 milliards) et n'a pas été vérifié. (3) Non vérifiés : les « 63 data centers » et « 28 GW » en France, le passage de 50 % à 75 % d'Américains opposés aux data centers.",
+   "notes": "Transcription automatique de la vidéo. Entretien militant : plusieurs affirmations sont à ne pas reprendre telles quelles. (1) Roumanie : l'élection de 2024 a été annulée par la Cour constitutionnelle roumaine (6 décembre 2024), pas par la Commission européenne ; le candidat d'extrême droite était arrivé en tête du premier tour. (2) Le « marché de 30 trillions » attribué à Anthropic est mal converti (30 000 milliards de dollars, pas 300 milliards) et n'a pas été vérifié. (3) Non vérifiés : les « 63 data centers » et « 28 GW » en France, le passage de 50 % à 75 % d'Américains opposés aux data centers (75 % correspond au sondage Heatmap Pro d'août 2026 ; Gallup donnait 71 % en mars 2026, voir src-gallup-datacenters-2026 ; le point de départ à 50 % n'est pas vérifié).",
    "lot": "VIDEOS"
   },
   {
@@ -14085,6 +14085,323 @@
    ],
    "reliability": "primaire",
    "notes": "Billet de blog de l'autrice. Il reprend un passage de son texte de 2019 sur le « féodalisme numérique » (entre guillemets dans le billet, non cité ici)."
+  },
+  {
+   "id": "src-dfg-datacenterbombs-2026",
+   "title": "Data Center Bombs : carte des data centers en Europe et de leurs impacts",
+   "authors": [
+    "p-dfg-asso",
+    "p-hubblo"
+   ],
+   "publisher": "Data for Good, avec Hubblo et Investigate Europe",
+   "date": "2026-12-03",
+   "url": "https://datacenterbombs.org/",
+   "lang": "en",
+   "kind": "outil",
+   "planets": [
+    "ecologie"
+   ],
+   "currents": [
+    "technocritique-fr",
+    "gouvernance"
+   ],
+   "thesis": "Carte collaborative d'environ 2 900 data centers existants et en projet en Europe (UE, Royaume-Uni, Norvège, Suisse, Islande), avec leur opérateur, leur puissance et une estimation de leur consommation d'électricité et d'eau et de leurs émissions. Elle recense aussi les oppositions locales. Ses auteurs y voient une condition du débat démocratique dans un secteur qui ne publie que des données agrégées.",
+   "key_facts": [
+    "2 987 data centers cartographiés (page d'accueil, 3 décembre 2026) ; sites en exploitation et projets annoncés, approuvés ou en construction.",
+    "Impacts estimés avec DCFootprint (Hubblo) à partir de la puissance et de la surface de chaque site : analyse de cycle de vie, scopes 1 à 3, mix électrique de chaque pays.",
+    "Données collectées par des bénévoles de Data for Good et par Investigate Europe, qui a vérifié la base.",
+    "Limites affichées : base non exhaustive (Allemagne la plus incomplète), ordres de grandeur et non chiffres de référence par site, contrats d'énergie renouvelable (PPA) et garanties d'origine non pris en compte."
+   ],
+   "quotes": [
+    {
+     "text": "The cloud is physical. It is built from steel, concrete, water, electricity, and vast amounts of land.",
+     "fr": "Le cloud est physique. Il est fait d'acier, de béton, d'eau, d'électricité et d'immenses surfaces de terrain.",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://datacenterbombs.org/about/"
+    },
+    {
+     "text": "We believe that transparency is a prerequisite for democratic decision-making.",
+     "fr": "Nous pensons que la transparence est une condition préalable à la décision démocratique.",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://datacenterbombs.org/about/"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Lancée le 3 décembre 2026, en ouverture du sommet Adopt AI (Grand Palais). Méthodologie : https://datacenterbombs.org/methodology/ (PDF daté du 2 décembre 2026). Outil militant : les chiffres sont des estimations par modèle, pas des mesures déclarées par les opérateurs. Page du projet : https://dataforgood.fr/projets/data-center-bombs"
+  },
+  {
+   "id": "src-dfg-boom-datacenters-2026",
+   "title": "Le boom des data centers : déminer les allégations trompeuses",
+   "authors": [
+    "p-lutz"
+   ],
+   "publisher": "Data for Good",
+   "date": "2026-12-03",
+   "url": "https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_Full_Report_bf028c9e5b.pdf",
+   "lang": "fr",
+   "kind": "rapport",
+   "planets": [
+    "ecologie",
+    "pouvoir",
+    "regulation"
+   ],
+   "currents": [
+    "technocritique-fr"
+   ],
+   "thesis": "Le rapport confronte une vingtaine d'affirmations de la filière (sobriété en eau, récupération de chaleur, emploi local, souveraineté, IA au service du climat) aux données disponibles. Il conclut que le déploiement prévu des data centers en France et en Europe est démesuré, entretenu par une opacité organisée et décidé hors de tout débat démocratique. Il demande la transparence site par site et un moratoire sur les grands data centers le temps de bâtir des politiques publiques.",
+   "key_facts": [
+    "France, si tous les projets se réalisaient : 11,5 fois plus d'énergie, 10 fois plus d'eau et un impact carbone multiplié par 9 par rapport aux data centers actuels (estimations datacenterbombs.org).",
+    "Eau : en comptant l'eau liée à la production d'électricité, les data centers consomment 11 à 62 fois plus que les 575 000 m3 de refroidissement avancés par la filière (chiffre de 2022, portant sur la moitié des sites).",
+    "Emploi : à Rovaltain (Drôme), 800 emplois directs et indirects annoncés pour un supercalculateur de 80 MW, contre 10 à 15 personnes sur site en exploitation selon le dossier technique.",
+    "Cadre juridique français : loi de simplification de la vie économique (26 mai 2026) permettant le statut de projet d'intérêt national majeur, décret du 21 avril 2026 restreignant les recours, décret du 2 mars 2026 retirant à la CNDP l'autosaisine sur les raccordements de data centers."
+   ],
+   "quotes": [
+    {
+     "text": "Le secteur des centres de données et des acteurs du numérique bénéficie d’une extraordinaire opacité.",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_Full_Report_bf028c9e5b.pdf"
+    },
+    {
+     "text": "Si tous les projets en France se réalisaient, ils consommeraient 11,5 fois plus en énergie, 10 fois plus en eau, et multiplieraient par 9 l’impact carbone que les centres de données ont aujourd’hui.",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_Full_Report_bf028c9e5b.pdf"
+    },
+    {
+     "text": "il ne faut pas confondre localisation des bâtiments et lieu du pouvoir",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_RESUME_c1bc218e52.pdf"
+    },
+    {
+     "text": "les centres de données n’annoncent jamais le nombre d’emplois pérennes sur site.",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_RESUME_c1bc218e52.pdf"
+    },
+    {
+     "text": "Cette trajectoire n’est pas une fatalité. Elle est le résultat de choix politiques.",
+     "speaker": "p-dfg-asso",
+     "status": "verifiee",
+     "checked_at": "https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_RESUME_c1bc218e52.pdf"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Rapport de 96 pages publié le 3 décembre 2026 avec datacenterbombs.org (PDF créé le 2 décembre). Autrice Alexandra Lutz, coordination Lou Welgryn. Résumé exécutif : https://s3.fr-par.scw.cloud/strapi-uploads/DATACENTERBOMB_RESUME_c1bc218e52.pdf. Rapport militant, qui se présente comme un fact-checking des narratifs de la filière. Multiplicateurs à ne pas mélanger : le rapport donne x9 pour le carbone en France, le résumé x6 pour l'Europe, Investigate Europe un facteur 8 pour les émissions européennes ; la page du projet parle d'une puissance installée multipliée par 8 en France. Non repris faute de recoupement : la démission de quatre élus à Étrechet (Indre), le sondage YouGov pour la campagne People v. Big Tech (75 % des Français placent les data centers en dernier pour le raccordement)."
+  },
+  {
+   "id": "src-ie-blackout-2026",
+   "title": "Revealed: Europe’s data centre plans could hike electricity use tenfold, erasing renewable gains",
+   "authors": [
+    "p-investigate-europe"
+   ],
+   "publisher": "Investigate Europe (série « Blackout »)",
+   "date": "2026-12-03",
+   "url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+   "lang": "en",
+   "kind": "article",
+   "planets": [
+    "ecologie",
+    "regulation"
+   ],
+   "currents": [
+    "gouvernance"
+   ],
+   "thesis": "Enquête menée avec Data for Good, Hubblo et des médias de 12 pays sur environ 2 900 data centers actifs ou en projet dans 32 pays. Si les quelque 800 projets se réalisaient, la consommation électrique des data centers européens serait multipliée par 10 et leurs émissions par 8. Les auteurs soulignent qu'une partie des projets ne verra pas le jour et que les contrats d'énergie renouvelable ne sont pas pris en compte.",
+   "key_facts": [
+    "Électricité : d'environ 77 TWh par an aujourd'hui à 733 TWh si tous les projets sont construits ; l'Allemagne a consommé un peu plus de 500 TWh l'an dernier.",
+    "Émissions : jusqu'à 116 millions de tonnes de gaz à effet de serre supplémentaires par an, l'équivalent de l'empreinte annuelle de la Belgique.",
+    "Eau : plus d'un projet sur quatre dans une région en stress hydrique élevé ou extrême.",
+    "Auteurs : Nico Schmidt et Ella Joyner."
+   ],
+   "quotes": [
+    {
+     "text": "The investigation found that electricity used by all of Europe’s data centres could rise from an estimated 77 terawatt-hours (TWh) annually at present to as much as 733 TWh if all planned projects are fully built out.",
+     "fr": "L'enquête montre que l'électricité consommée par l'ensemble des data centers européens pourrait passer d'environ 77 térawattheures (TWh) par an aujourd'hui à 733 TWh si tous les projets prévus sont entièrement construits.",
+     "speaker": "p-investigate-europe",
+     "status": "verifiee",
+     "checked_at": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-"
+    },
+    {
+     "text": "Although it is unlikely all announced projects will be completed, the analysis exposes a cocktail of potential climate risks emanating from a sector that has long fought to keep its environmental footprint hidden from public view.",
+     "fr": "Même s'il est peu probable que tous les projets annoncés aboutissent, l'analyse révèle un cocktail de risques climatiques potentiels venant d'un secteur qui s'est longtemps battu pour soustraire son empreinte environnementale au regard du public.",
+     "speaker": "p-investigate-europe",
+     "status": "verifiee",
+     "checked_at": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Les chiffres reposent sur la base datacenterbombs.org et le calculateur DCFootprint (Hubblo) : ce n'est pas un recoupement indépendant des chiffres de Data for Good. L'article précise que les contrats et certificats d'énergie renouvelable des opérateurs ne sont pas comptés. Reprises dans la presse européenne le même jour (The Guardian, NRK, Follow the Money…)."
+  },
+  {
+   "id": "src-rte-bp2025",
+   "title": "Bilan prévisionnel 2025-2035 (résumé exécutif)",
+   "authors": [
+    "p-rte"
+   ],
+   "publisher": "RTE",
+   "date": "2025-12-09",
+   "url": "https://assets.rte-france.com/prod/public/2025-12/2025-12-09-BP2025-resume-executif-synthese.pdf",
+   "lang": "fr",
+   "kind": "rapport",
+   "planets": [
+    "ecologie",
+    "regulation"
+   ],
+   "currents": [
+    "gouvernance"
+   ],
+   "thesis": "Le gestionnaire du réseau de transport d'électricité estime que la France, dont la production est abondante et décarbonée à 95 %, peut accueillir de nouveaux usages électro-intensifs, dont les data centers, sans conflit d'approvisionnement avec la décarbonation des transports, de l'industrie et du bâtiment. Il demande en revanche de réformer l'accès au réseau pour que les projets les plus mûrs passent en priorité et pour éviter une « saturation administrative » dans certaines zones.",
+   "key_facts": [
+    "Production d'électricité française décarbonée à 95 % ; record d'exports nets en 2024.",
+    "Les data centers déjà raccordés n'utilisent que 20 % de leur puissance de raccordement contractuelle.",
+    "Le dispositif de réservation des capacités du réseau de transport doit être revu pour donner la priorité aux projets les plus mûrs."
+   ],
+   "quotes": [
+    {
+     "text": "il n’existe pas de risque de conflits d’usage entre les différents secteurs à décarboner de manière prioritaire pour l’action pour le climat (transports, industrie, bâtiment), ou entre ces derniers et le numérique.",
+     "speaker": "p-rte",
+     "status": "verifiee",
+     "checked_at": "https://assets.rte-france.com/prod/public/2025-12/2025-12-09-BP2025-resume-executif-synthese.pdf"
+    },
+    {
+     "text": "La consommation effective du numérique demeure cependant difficile à bien anticiper, les datacenters déjà raccordés n’utilisant par exemple à date que 20% de leur puissance contractuelle de raccordement.",
+     "speaker": "p-rte",
+     "status": "verifiee",
+     "checked_at": "https://assets.rte-france.com/prod/public/2025-12/2025-12-09-BP2025-resume-executif-synthese.pdf"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Contrepoint direct au rapport de Data for Good (src-dfg-boom-datacenters-2026), qui voit un conflit d'usage sur les raccordements à court terme et sur la capacité électrique vers 2035. Le rapport de Data for Good cite aussi un article de La Tribune (20 octobre 2026) où RTE affirme qu'il n'y aura « pas besoin de moratoire » : article non consulté. Le Bilan prévisionnel 2025 comprend plusieurs volumes publiés entre décembre 2025 et janvier 2026 ; le volet consommation (23 décembre 2025) détaille les taux de concrétisation retenus pour les data centers."
+  },
+  {
+   "id": "src-gallup-datacenters-2026",
+   "title": "Americans Oppose AI Data Centers in Their Area",
+   "authors": [
+    "p-gallup"
+   ],
+   "publisher": "Gallup",
+   "date": "2026-05-13",
+   "url": "https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx",
+   "lang": "en",
+   "kind": "étude",
+   "planets": [
+    "ecologie"
+   ],
+   "currents": [],
+   "thesis": "Dans son premier sondage sur le sujet, Gallup trouve que 71 % des adultes américains s'opposent à la construction d'un data center pour l'IA près de chez eux, dont 48 % fortement ; environ un quart y sont favorables. L'opposition est majoritaire dans tous les groupes partisans, mais plus intense chez les démocrates.",
+   "key_facts": [
+    "Terrain du 2 au 18 mars 2026, par téléphone, auprès de 1 000 adultes ; marge d'erreur de 4 points.",
+    "Fortement opposés : 56 % des démocrates, 48 % des indépendants, 39 % des républicains ; 55 % des femmes contre 43 % des hommes."
+   ],
+   "quotes": [
+    {
+     "text": "Seven in 10 Americans oppose constructing data centers for artificial intelligence in their local area, including nearly half, 48%, who are strongly opposed.",
+     "fr": "Sept Américains sur dix s'opposent à la construction de data centers pour l'intelligence artificielle près de chez eux, dont près de la moitié, 48 %, fortement.",
+     "speaker": "p-gallup",
+     "status": "verifiee",
+     "checked_at": "https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx"
+    },
+    {
+     "text": "Democrats are much more likely than Republicans to be strongly opposed, 56% vs. 39%, with independents between the two at 48%.",
+     "fr": "Les démocrates sont bien plus nombreux que les républicains à y être fortement opposés (56 % contre 39 %), les indépendants se situant entre les deux, à 48 %.",
+     "speaker": "p-gallup",
+     "status": "verifiee",
+     "checked_at": "https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx"
+    }
+   ],
+   "reliability": "primaire",
+   "notes": "Article signé Jeffrey M. Jones. Autres mesures, non relues mot pour mot : Heatmap Pro / Embold Research donne 75 % d'électeurs inscrits opposés en août 2026 (2 045 répondants), puis 71 % en octobre 2026, avec un recul de l'opposition chez les républicains (https://heatmap.news/daily/data-center-polling-october-2026, accès limité). Le chiffre de « 76 % » repris par une partie de la presse française n'a été retrouvé dans aucune source primaire."
+  },
+  {
+   "id": "src-ash-midterms-2026",
+   "title": "What the 2026 Midterm Results Mean for Technology Policy",
+   "authors": [
+    "p-hubbard"
+   ],
+   "publisher": "Ash Center for Democratic Governance and Innovation (Harvard Kennedy School)",
+   "date": "2026-11-10",
+   "url": "https://ash.harvard.edu/articles/what-the-2026-midterm-results-mean-for-technology-policy/",
+   "lang": "en",
+   "kind": "article",
+   "planets": [
+    "ecologie",
+    "regulation"
+   ],
+   "currents": [
+    "gouvernance"
+   ],
+   "thesis": "Pour l'autrice, les data centers ont été le premier enjeu technologique des élections de mi-mandat du 3 novembre 2026 : 40 des 41 mesures locales adoptées dans 10 États limitent leur développement (plafonds de puissance, moratoires temporaires, référendums de zonage, interdictions), toutes décidées à l'échelle locale. Plusieurs élus ont fait campagne sur des moratoires, tandis que les super PAC de l'IA ont dépensé des dizaines de millions de dollars.",
+   "key_facts": [
+    "Le camp favorable aux limites a dépassé 70 % des voix dans 30 des 41 mesures ; l'Ohio en compte 21, toutes restrictives.",
+    "Texas : la gouverneure élue Gina Hinojosa a promis un moratoire immédiat à l'échelle de l'État jusqu'à l'adoption de protections par le Parlement texan. Caroline du Sud : la sénatrice élue Annie Andrews a proposé un moratoire de deux ans sur les nouveaux projets.",
+    "Fin septembre 2026, les super PAC de l'IA alignés sur OpenAI et Anthropic avaient dépensé 55,7 millions de dollars, surtout pendant les primaires."
+   ],
+   "quotes": [
+    {
+     "text": "On November 3, 40 of the 41 local data center measures that passed across 10 states favored limited development.",
+     "fr": "Le 3 novembre, 40 des 41 mesures locales sur les data centers adoptées dans 10 États allaient dans le sens d'un développement limité.",
+     "speaker": "p-hubbard",
+     "status": "verifiee",
+     "checked_at": "https://ash.harvard.edu/articles/what-the-2026-midterm-results-mean-for-technology-policy/"
+    },
+    {
+     "text": "In a meaningful exercise of civic power, communities themselves are deciding the shape of AI’s physical footprint.",
+     "fr": "Dans un exercice significatif du pouvoir citoyen, les communautés décident elles-mêmes de la forme que prend l'empreinte physique de l'IA.",
+     "speaker": "p-hubbard",
+     "status": "verifiee",
+     "checked_at": "https://ash.harvard.edu/articles/what-the-2026-midterm-results-mean-for-technology-policy/"
+    }
+   ],
+   "reliability": "secondaire",
+   "notes": "Commentaire signé : les vues de l'autrice n'engagent pas l'Ash Center. Décompte établi d'après Ballotpedia (page non consultée). Le Center on Global Energy Policy (src-cgep-midterms-prix-2026) cite, d'après Ballotpedia également, 47 mesures dont 46 restrictives sur l'ensemble de l'année 2026 : les périmètres diffèrent (scrutin du 3 novembre ou année entière). Les promesses de moratoire sont des engagements de campagne, pas des décisions."
+  },
+  {
+   "id": "src-cgep-midterms-prix-2026",
+   "title": "How the Midterm Results Could Affect Data Center Growth and Electricity Prices: Q&A",
+   "authors": [
+    "p-arent",
+    "p-shastry"
+   ],
+   "publisher": "Center on Global Energy Policy (Columbia University SIPA)",
+   "date": "2026-11-19",
+   "url": "https://www.energypolicy.columbia.edu/how-the-midterm-results-could-affect-data-center-growth-and-electricity-prices-qa/",
+   "lang": "en",
+   "kind": "article",
+   "planets": [
+    "ecologie",
+    "regulation"
+   ],
+   "currents": [
+    "gouvernance"
+   ],
+   "thesis": "Les auteurs évaluent l'effet possible des élections de mi-mandat sur les data centers et nuancent leur lien avec les factures d'électricité. Jusqu'à récemment, la hausse des prix de détail s'expliquait surtout par l'équipement, le combustible et la modernisation du réseau, sauf dans la zone PJM ; la demande des data centers commence toutefois à peser sur les prix de gros.",
+   "key_facts": [
+    "Les cinq États qui ont changé de parti au poste de gouverneur et portent de gros projets (Texas, Géorgie, Ohio, Nevada, Iowa) représentent 142,5 GW de demande annoncée, environ 41 % du total national ; ralentissements ou moratoires pourraient toucher jusqu'à 50 GW en deux ou trois ans.",
+    "Selon le Lawrence Berkeley National Laboratory, les prix résidentiels moyens ont à peu près suivi l'inflation de 2019 à 2024.",
+    "Un document de travail de la Fed de Dallas estime que la demande des data centers a relevé les prix de gros de l'électricité de 6,9 % au niveau national en 2025, et jusqu'à 15 % dans certaines régions."
+   ],
+   "quotes": [
+    {
+     "text": "Until recently, load growth, including from data centers, had not been a principal driver of electricity prices, except in PJM (the mid-Atlantic states) where capacity auction mechanisms and ceiling prices pushed prices up.",
+     "fr": "Jusqu'à récemment, la croissance de la demande, y compris celle des data centers, n'était pas un moteur principal des prix de l'électricité, sauf dans la zone PJM (États du centre-Atlantique), où les mécanismes d'enchères de capacité et les prix plafonds ont fait monter les prix.",
+     "speaker": "p-arent",
+     "status": "verifiee",
+     "checked_at": "https://www.energypolicy.columbia.edu/how-the-midterm-results-could-affect-data-center-growth-and-electricity-prices-qa/"
+    },
+    {
+     "text": "These findings do not mean that data center demand had no effect on prices, however.",
+     "fr": "Ces résultats ne signifient pas pour autant que la demande des data centers n'a eu aucun effet sur les prix.",
+     "speaker": "p-arent",
+     "status": "verifiee",
+     "checked_at": "https://www.energypolicy.columbia.edu/how-the-midterm-results-could-affect-data-center-growth-and-electricity-prices-qa/"
+    }
+   ],
+   "reliability": "secondaire",
+   "notes": "Billet de blog cosigné (« represents the research and views of the author(s) », susceptible d'être révisé) ; citations attribuées au premier auteur par convention. Utile comme nuance au récit « les data centers font flamber les factures »."
   }
  ],
  "people": [
@@ -18172,6 +18489,83 @@
     "gouvernance"
    ],
    "country": "GB"
+  },
+  {
+   "id": "p-dfg-asso",
+   "name": "Data for Good",
+   "role": "Association française de bénévoles du numérique d'intérêt général, éditrice de datacenterbombs.org",
+   "currents": [
+    "technocritique-fr"
+   ],
+   "country": "FR"
+  },
+  {
+   "id": "p-lutz",
+   "name": "Alexandra Lutz",
+   "role": "Autrice du rapport « Le boom des data centers » (Data for Good)",
+   "currents": [
+    "technocritique-fr"
+   ],
+   "country": "FR"
+  },
+  {
+   "id": "p-hubblo",
+   "name": "Hubblo",
+   "role": "Laboratoire de recherche indépendant sur les impacts environnementaux du numérique, mainteneur du calculateur DCFootprint",
+   "currents": [
+    "gouvernance"
+   ],
+   "country": "FR"
+  },
+  {
+   "id": "p-investigate-europe",
+   "name": "Investigate Europe",
+   "role": "Coopérative européenne de journalisme d'investigation",
+   "currents": [],
+   "country": "EU"
+  },
+  {
+   "id": "p-rte",
+   "name": "RTE (Réseau de transport d'électricité)",
+   "role": "Gestionnaire du réseau public de transport d'électricité en France (auteur collectif)",
+   "currents": [
+    "gouvernance"
+   ],
+   "country": "FR"
+  },
+  {
+   "id": "p-gallup",
+   "name": "Gallup",
+   "role": "Institut de sondage américain (auteur collectif)",
+   "currents": [],
+   "country": "US"
+  },
+  {
+   "id": "p-hubbard",
+   "name": "Sarah Hubbard",
+   "role": "Directrice adjointe Technologie et démocratie, Allen Lab for Democracy Renovation, Ash Center (Harvard Kennedy School)",
+   "currents": [
+    "gouvernance"
+   ],
+   "country": "US"
+  },
+  {
+   "id": "p-arent",
+   "name": "Douglas J. Arent",
+   "role": "Global Fellow, Center on Global Energy Policy (Columbia University SIPA)",
+   "currents": [
+    "gouvernance"
+   ],
+   "country": "US"
+  },
+  {
+   "id": "p-shastry",
+   "name": "Vivek Shastry",
+   "role": "Directeur adjoint Énergie pour le développement, Center on Global Energy Policy (Columbia University SIPA)",
+   "currents": [
+    "gouvernance"
+   ],
+   "country": "US"
   }
  ],
  "relations": [
@@ -19496,9 +19890,9 @@
   },
   {
    "planet": "ecologie",
-   "question": "Les 98 projets de data centers en France relèvent-ils d'un choix démocratique local (eau, foncier, électricité) ou d'un « intérêt national majeur » au nom de la souveraineté ? Qui doit trancher, et le boycott est-il une réponse pertinente ?",
+   "question": "Les dizaines de projets de data centers en France (98 en cours de déploiement selon Le nuage était sous nos pieds, 84 nouveaux projets selon Data for Good) relèvent-ils d'un choix démocratique local (eau, foncier, électricité) ou d'un « intérêt national majeur » au nom de la souveraineté ? Qui doit trancher, et le boycott est-il une réponse pertinente ?",
    "variants": {
-    "elus": "Les 98 projets de data centers en France relèvent-ils d'un choix démocratique local (eau, foncier, électricité) ou d'un « intérêt national majeur » au nom de la souveraineté ? Quelle place une commune ou une intercommunalité doit-elle garder dans la décision, et à quelles conditions dire oui ?"
+    "elus": "Les dizaines de projets de data centers en France (98 en cours de déploiement selon Le nuage était sous nos pieds, 84 nouveaux projets selon Data for Good) relèvent-ils d'un choix démocratique local (eau, foncier, électricité) ou d'un « intérêt national majeur » au nom de la souveraineté ? Quelle place une commune ou une intercommunalité doit-elle garder dans la décision, et à quelles conditions dire oui ?"
    }
   },
   {
@@ -19875,6 +20269,15 @@
     "citoyens": "Des chatbots sont utilisés comme confidents ou comme soutien psychologique ; certains essais sont encourageants, d'autres études relèvent des réponses dangereuses. Vous est-il déjà arrivé de confier à un chatbot ce que vous n'auriez dit à personne ? Qu'attendriez-vous de lui en cas de détresse ?",
     "tech": "Une étude de Stanford constate que les chatbots répondent de façon inappropriée à des situations critiques dans au moins un cas sur cinq, en partie par complaisance. Si vous conceviez un assistant conversationnel, comment repéreriez-vous une détresse, et que feriez-vous : orienter vers une aide, alerter un proche, mettre fin à la conversation ?",
     "elus": "Faut-il, comme l'Illinois, interdire la thérapie par IA, ou l'encadrer pour qu'elle complète une offre de soins psychiques insuffisante ?"
+   }
+  },
+  {
+   "planet": "ecologie",
+   "question": "Aux États-Unis, 40 des 41 mesures locales votées le 3 novembre 2026 ont limité les data centers. Faut-il en France un référendum local, ou un droit de veto des communes, sur les grands projets, même au risque de freiner un objectif national ?",
+   "variants": {
+    "elus": "Aux États-Unis, 40 des 41 mesures locales votées le 3 novembre 2026 ont limité les data centers. Accepteriez-vous qu'un grand projet sur votre territoire soit soumis au vote des habitants, et à quelles conditions ?",
+    "scolaire": "Aux États-Unis, des habitants ont voté contre l'installation de data centers près de chez eux. Est-ce aux habitants de décider, ou à l'État ?",
+    "citoyens": "Aux États-Unis, des habitants ont voté contre des data centers près de chez eux. Aimeriez-vous pouvoir voter sur un tel projet dans votre commune ?"
    }
   }
  ],

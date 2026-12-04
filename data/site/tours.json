@@ -308,7 +308,7 @@
         {
           "from": [
             "facture",
-            5
+            8
           ],
           "question": "Accepteriez-vous un budget carbone de l'IA pour votre organisation, et qui l'arbitrerait ?",
           "quotes": [
@@ -344,6 +344,12 @@
             3
           ],
           "question": "Qui devrait décider de l'implantation d'un data center sur votre territoire : l'État, la commune, les habitants ? Et à quelles conditions dire oui ?"
+        },
+        {
+          "from": [
+            "facture",
+            5
+          ]
         },
         {
           "stop": "information",
@@ -1145,19 +1151,86 @@
         },
         {
           "planet": "ecologie",
-          "title": "Des conflits d'usage bien réels",
-          "text": "En Malaisie, les capacités réservées par les data centers autour de Johor atteignent 43 % de l'offre de l'électricien national, pour 3 % réellement utilisés fin 2024. En France, plus d'une trentaine d'oppositions locales contestent de nouveaux projets. Le sociologue Clément Marquet montre comment ces infrastructures contraignent les choix électriques publics.",
+          "title": "Conflits d'usage : réels ou évitables ?",
+          "text": "En Malaisie, les capacités réservées par les data centers autour de Johor atteignent 43 % de l'offre de l'électricien national, pour 3 % réellement utilisés fin 2024. En France, RTE juge au contraire qu'une électricité abondante et décarbonée permet d'accueillir les data centers sans conflit avec la décarbonation des transports, de l'industrie et du bâtiment, tout en notant que les sites raccordés n'utilisent que 20 % de leur puissance réservée. Data for Good y voit déjà un conflit sur les raccordements, et plus d'une trentaine d'oppositions locales contestent de nouveaux projets.",
           "quotes": [
             [
               "src-iseas-malaysia-datacentres",
               0
             ],
             [
-              "src-marquet-numerique-immateriel",
-              1
+              "src-rte-bp2025",
+              0
             ]
           ],
           "question": "Qui devrait décider de l'implantation d'un data center : l'État, la commune, les habitants ?"
+        },
+        {
+          "planet": "ecologie",
+          "title": "La carte que le secteur ne publie pas",
+          "text": "Les données que les opérateurs transmettent à la Commission européenne ne sont publiées qu'agrégées par pays. Data for Good, le laboratoire Hubblo et les journalistes d'Investigate Europe ont donc recensé eux-mêmes près de 2 900 data centers en Europe. Si tous les projets voyaient le jour, la consommation électrique des data centers européens passerait d'environ 77 à 733 TWh par an, plus que celle de l'Allemagne. Ce sont des ordres de grandeur : beaucoup de projets n'aboutiront pas, et les contrats d'énergie renouvelable ne sont pas comptés.",
+          "quotes": [
+            [
+              "src-dfg-boom-datacenters-2026",
+              0
+            ],
+            [
+              "src-ie-blackout-2026",
+              0
+            ]
+          ],
+          "question": "Faut-il obliger chaque data center à publier sa consommation d'eau et d'électricité, même au nom du secret des affaires ?",
+          "variants": {
+            "elus": {
+              "question": "Exigeriez-vous qu'un porteur de projet publie ses consommations d'eau et d'électricité avant toute décision d'urbanisme ?"
+            },
+            "entreprises": {
+              "question": "Demanderiez-vous à votre hébergeur ou fournisseur de cloud les consommations de ses data centers, site par site ?"
+            },
+            "scolaire": {
+              "question": "Peut-on débattre d'un projet près de chez soi sans connaître ce qu'il consommera ?"
+            }
+          }
+        },
+        {
+          "planet": "ecologie",
+          "title": "Qui profite, qui paie ?",
+          "text": "Emplois, recettes fiscales, souveraineté : Data for Good confronte les promesses aux dossiers. À Rovaltain, dans la Drôme, 800 emplois directs et indirects ont été annoncés pour un supercalculateur de 80 MW, quand le dossier technique prévoit 10 à 15 personnes sur site en exploitation. Et un data center installé en Europe mais exploité par une entreprise américaine reste soumis au droit américain.",
+          "quotes": [
+            [
+              "src-dfg-boom-datacenters-2026",
+              3
+            ],
+            [
+              "src-dfg-boom-datacenters-2026",
+              2
+            ]
+          ],
+          "question": "En échange de l'eau, de l'électricité et du foncier, que devrait garantir un data center au territoire qui l'accueille ?"
+        },
+        {
+          "planet": "ecologie",
+          "title": "Aux États-Unis, la fronde passe par les urnes",
+          "text": "En mars 2026, selon Gallup, 71 % des Américains s'opposaient à un data center pour l'IA près de chez eux, avec une majorité dans tous les camps politiques. Le 3 novembre, lors des élections de mi-mandat, 40 des 41 mesures locales adoptées dans 10 États ont limité ces projets : plafonds de puissance, moratoires, interdictions. La hausse des factures d'électricité a pesé dans la campagne, mais des chercheurs de Columbia rappellent que les data centers n'en étaient pas jusqu'ici le principal moteur, sauf dans les États du centre-Atlantique.",
+          "quotes": [
+            [
+              "src-ash-midterms-2026",
+              0
+            ],
+            [
+              "src-cgep-midterms-prix-2026",
+              0
+            ]
+          ],
+          "question": "Faut-il soumettre les grands projets de data centers au vote des habitants ?",
+          "variants": {
+            "elus": {
+              "question": "Soumettriez-vous un grand projet de data center à une consultation des habitants, et vous engageriez-vous à en respecter le résultat ?"
+            },
+            "scolaire": {
+              "question": "Les habitants d'une commune devraient-ils pouvoir voter pour ou contre un data center ?"
+            }
+          }
         },
         {
           "planet": "ethique",
@@ -1178,15 +1251,15 @@
         {
           "planet": "ecologie",
           "title": "Gouverner la sobriété",
-          "text": "Pour Clément Marquet, mesurer ne suffit pas : il faut des seuils et des obligations. Data for Good propose de renverser la question, en choisissant d'abord la société qu'on veut, puis la place qu'on y donne à la technologie.",
+          "text": "Pour Clément Marquet, mesurer ne suffit pas : il faut des seuils et des obligations. Data for Good réclame la transparence site par site et un moratoire sur les grands data centers, le temps de fixer des règles, et propose de choisir d'abord la société qu'on veut, puis la place qu'on y donne à la technologie.",
           "quotes": [
             [
               "src-marquet-numerique-immateriel",
               0
             ],
             [
-              "src-blast-grand-enfumage",
-              0
+              "src-dfg-boom-datacenters-2026",
+              4
             ]
           ],
           "question": "Accepterais-tu un quota d'usage de l'IA, comme un budget carbone, pour toi ou ton organisation ?",
